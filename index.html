@@ -1,15 +1,4 @@
 <!DOCTYPE html>
-<html lang="en">
-
-  <head>
-    <meta charset="UTF-8">
-    <title>HTML pen</title>
-    
-
-  </head>
-    
-  <body>
-  <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -48,7 +37,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            padding: 12px 8%;
+            padding: 16px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -57,16 +46,15 @@
         }
 
         .logo-link {
-            display: flex;
-            align-items: center;
             text-decoration: none;
         }
 
-        /* تنسيق الشعار المرفوع وتأكيده بصرياً */
-        .main-logo-img {
-            height: 55px; 
-            width: auto;
-            object-fit: contain;
+        /* تنسيق اسم المنصة النصي كبديل للشعار */
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin: 0;
         }
 
         .cta-header-btn {
@@ -334,7 +322,7 @@
 
     <header>
         <a href="#" class="logo-link">
-            <img src="1000000742.png" alt="شعار تيسرت" class="main-logo-img">
+            <h1 class="logo-text">منصة تيسرت</h1>
         </a>
         <a href="https://wa.me/966580069780" class="cta-header-btn" target="_blank">تواصل معنا</a>
     </header>
@@ -546,8 +534,4 @@
         updateCalculatorView();
     </script>
 </body>
-</html>
-    
-  </body>
-  
 </html>
